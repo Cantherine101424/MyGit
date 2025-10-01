@@ -1,0 +1,6 @@
+torch>=1.7.0
+onnx>=1.8.0
+tensorflow>=2.4.0
+tf2onnx>=1.8.0
+onnx2tf>=1.0.0
+numpy>=1.19.2 
